@@ -29,6 +29,114 @@
   },
   "properties": [
     {
+      "id": "BLOG-224526806740",
+      "area": "노량진7구역",
+      "region": "노량진뉴타운",
+      "unit": "원문 확인",
+      "sale": null,
+      "loan": null,
+      "contribution": null,
+      "refund": 0,
+      "initial": null,
+      "total": null,
+      "status": "available",
+      "inventory": "owned",
+      "featured": false,
+      "public": false,
+      "listedAt": "2026-12-22",
+      "verified": "2026.12.22",
+      "verificationLabel": "2026년 12월 4주차 확인매물",
+      "blogTitle": "■노량진7구역 59C 입주권 매물 | 12월 착공·초기투자금 14억, 매매가 15억",
+      "blogUrl": "https://blog.naver.com/partir_12/224526806740",
+      "imageUrl": "assets/properties/BLOG-224526806740.png",
+      "imageAlt": "노량진7구역 원문 확인 입주권 대표 이미지",
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "url": "assets/properties/BLOG-224526806740.png",
+          "alt": "노량진7구역 원문 확인 입주권 대표 이미지",
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMTMy/MDAxNzk3OTI4NzE1MjI4.x5BT21ddyuvjoCooSS4ASozC0Utb_CIWevpjUcY7eCwg.vKT7Sx1j3VT9K-ePNfXJOSlLAs_h8SvwvpyTO_UclHog.PNG/01_노량진7구역_59C입주권_썸네일.png?type=s3"
+        }
+      ],
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMTMy/MDAxNzk3OTI4NzE1MjI4.x5BT21ddyuvjoCooSS4ASozC0Utb_CIWevpjUcY7eCwg.vKT7Sx1j3VT9K-ePNfXJOSlLAs_h8SvwvpyTO_UclHog.PNG/01_노량진7구역_59C입주권_썸네일.png?type=s3",
+      "source": "네이버 블로그",
+      "advertising": {
+        "reviewStatus": "needs_review",
+        "propertyType": "재개발 조합원입주권",
+        "transactionType": "매매",
+        "location": "",
+        "areaSqm": null,
+        "floor": "",
+        "totalFloors": "",
+        "approvalDate": "",
+        "direction": "",
+        "directionBasis": "",
+        "rooms": null,
+        "bathrooms": null,
+        "moveInDate": "",
+        "parking": "",
+        "managementFee": null,
+        "managementFeeDetails": ""
+      },
+      "needsReview": true,
+      "dataNote": "새 블로그 매물입니다. 공개 금액은 관리자 확인 후 입력합니다."
+    },
+    {
+      "id": "BLOG-224526311447",
+      "area": "노량진1구역",
+      "region": "노량진뉴타운",
+      "unit": "84",
+      "sale": null,
+      "loan": null,
+      "contribution": null,
+      "refund": 0,
+      "initial": null,
+      "total": null,
+      "status": "available",
+      "inventory": "owned",
+      "featured": false,
+      "public": false,
+      "listedAt": "2026-12-22",
+      "verified": "2026.12.22",
+      "verificationLabel": "2026년 12월 4주차 확인매물",
+      "blogTitle": "■[노량진1구역 매물] 19.5억으로 가격 조정 | 기존 72㎡ 신청·84 재분양 신청 안내, 총매수가 30.1억(가정)",
+      "blogUrl": "https://blog.naver.com/partir_12/224526311447",
+      "imageUrl": "assets/properties/BLOG-224526311447.png",
+      "imageAlt": "노량진1구역 84 입주권 대표 이미지",
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "url": "assets/properties/BLOG-224526311447.png",
+          "alt": "노량진1구역 84 입주권 대표 이미지",
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMjU0/MDAxNzk3OTA4NTU4MTgx.HQv-usNzT93iQZ8aA2nwZ6RNz5VXehGIVVSWPVqo8owg.MovWtxujxv--f7GzsUpQvqeUXd8LA7jnE2pNNugrPK4g.PNG/c1445b3a-e027-4f4e-9580-56f7ea6e020a_(1).png?type=s3"
+        }
+      ],
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMjU0/MDAxNzk3OTA4NTU4MTgx.HQv-usNzT93iQZ8aA2nwZ6RNz5VXehGIVVSWPVqo8owg.MovWtxujxv--f7GzsUpQvqeUXd8LA7jnE2pNNugrPK4g.PNG/c1445b3a-e027-4f4e-9580-56f7ea6e020a_(1).png?type=s3",
+      "source": "네이버 블로그",
+      "advertising": {
+        "reviewStatus": "needs_review",
+        "propertyType": "재개발 조합원입주권",
+        "transactionType": "매매",
+        "location": "",
+        "areaSqm": null,
+        "floor": "",
+        "totalFloors": "",
+        "approvalDate": "",
+        "direction": "",
+        "directionBasis": "",
+        "rooms": null,
+        "bathrooms": null,
+        "moveInDate": "",
+        "parking": "",
+        "managementFee": null,
+        "managementFeeDetails": ""
+      },
+      "needsReview": true,
+      "dataNote": "새 블로그 매물입니다. 공개 금액은 관리자 확인 후 입력합니다."
+    },
+    {
       "id": "BLOG-224524948055",
       "area": "노량진7구역",
       "region": "노량진뉴타운",
@@ -56,10 +164,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224524948055.png",
           "alt": "노량진7구역 84B 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMjE4/MDAxNzk3ODI0NzIzNjA1.UFORdP7zvSA5ti8Ci8afLIsQ0YvClXpgbgGS5Cw903Ig.B3vCmelf440bl71LpSwJECDfe0xOvktRNf2q-6XelAkg.PNG/ee1b875f-1ebd-455a-a163-a9b5352d635b_%282%29.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMjE4/MDAxNzk3ODI0NzIzNjA1.UFORdP7zvSA5ti8Ci8afLIsQ0YvClXpgbgGS5Cw903Ig.B3vCmelf440bl71LpSwJECDfe0xOvktRNf2q-6XelAkg.PNG/ee1b875f-1ebd-455a-a163-a9b5352d635b_(2).png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMjE4/MDAxNzk3ODI0NzIzNjA1.UFORdP7zvSA5ti8Ci8afLIsQ0YvClXpgbgGS5Cw903Ig.B3vCmelf440bl71LpSwJECDfe0xOvktRNf2q-6XelAkg.PNG/ee1b875f-1ebd-455a-a163-a9b5352d635b_%282%29.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMjE4/MDAxNzk3ODI0NzIzNjA1.UFORdP7zvSA5ti8Ci8afLIsQ0YvClXpgbgGS5Cw903Ig.B3vCmelf440bl71LpSwJECDfe0xOvktRNf2q-6XelAkg.PNG/ee1b875f-1ebd-455a-a163-a9b5352d635b_(2).png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -110,10 +218,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224525332901.png",
           "alt": "노량진8구역 84A 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMTA1/MDAxNzk3ODQxMTA2Nzgx.ef3izhBp03FoRyrPxSuRffOMswb2PqiCFv17yYc7ilYg.ZeCS8p0ZCG7Kq0HstTfuHG6_-qrnX1VXjGeFXjX4ogcg.PNG/1493a969-e94f-4460-b5fc-fa791845aa8b_%281%29.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMTA1/MDAxNzk3ODQxMTA2Nzgx.ef3izhBp03FoRyrPxSuRffOMswb2PqiCFv17yYc7ilYg.ZeCS8p0ZCG7Kq0HstTfuHG6_-qrnX1VXjGeFXjX4ogcg.PNG/1493a969-e94f-4460-b5fc-fa791845aa8b_(1).png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMTA1/MDAxNzk3ODQxMTA2Nzgx.ef3izhBp03FoRyrPxSuRffOMswb2PqiCFv17yYc7ilYg.ZeCS8p0ZCG7Kq0HstTfuHG6_-qrnX1VXjGeFXjX4ogcg.PNG/1493a969-e94f-4460-b5fc-fa791845aa8b_%281%29.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMTA1/MDAxNzk3ODQxMTA2Nzgx.ef3izhBp03FoRyrPxSuRffOMswb2PqiCFv17yYc7ilYg.ZeCS8p0ZCG7Kq0HstTfuHG6_-qrnX1VXjGeFXjX4ogcg.PNG/1493a969-e94f-4460-b5fc-fa791845aa8b_(1).png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -164,10 +272,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224525307931.png",
           "alt": "노량진4구역 원문 확인 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMjk4/MDAxNzk3ODM3MDM5NTMz.aTQa4o_mS3HNQ0LxKKTahMAgg1PNUTpB-OwEBAGTIBsg.phrgcyPfOseFehrVC2F5oZ-_YHcdgzKPb-Z1RBUcvrAg.PNG/01_%B3%EB%B7%AE%C1%F84%B1%B8%BF%AA_106%C0%D4%C1%D6%B1%C7_%BD%E6%B3%D7%C0%CF.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMjk4/MDAxNzk3ODM3MDM5NTMz.aTQa4o_mS3HNQ0LxKKTahMAgg1PNUTpB-OwEBAGTIBsg.phrgcyPfOseFehrVC2F5oZ-_YHcdgzKPb-Z1RBUcvrAg.PNG/01_노량진4구역_106입주권_썸네일.png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMjk4/MDAxNzk3ODM3MDM5NTMz.aTQa4o_mS3HNQ0LxKKTahMAgg1PNUTpB-OwEBAGTIBsg.phrgcyPfOseFehrVC2F5oZ-_YHcdgzKPb-Z1RBUcvrAg.PNG/01_%B3%EB%B7%AE%C1%F84%B1%B8%BF%AA_106%C0%D4%C1%D6%B1%C7_%BD%E6%B3%D7%C0%CF.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMjk4/MDAxNzk3ODM3MDM5NTMz.aTQa4o_mS3HNQ0LxKKTahMAgg1PNUTpB-OwEBAGTIBsg.phrgcyPfOseFehrVC2F5oZ-_YHcdgzKPb-Z1RBUcvrAg.PNG/01_노량진4구역_106입주권_썸네일.png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -218,10 +326,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224525254067.png",
           "alt": "노량진1구역 84 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMyAg/MDAxNzk3ODM3NzM2OTA0.Kvgzk-zTD3pyf3vsEODoIevMMnE-uIq4TGowv4XWTegg.q4bnfUB6l5YEP9hGibEUX3Wv6VLMv6DfflTFoDCmU0Ug.PNG/%B3%EB%B7%AE%C1%F81%B1%B8%BF%AA_1_%B8%DE%C0%CE_%281%29.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMyAg/MDAxNzk3ODM3NzM2OTA0.Kvgzk-zTD3pyf3vsEODoIevMMnE-uIq4TGowv4XWTegg.q4bnfUB6l5YEP9hGibEUX3Wv6VLMv6DfflTFoDCmU0Ug.PNG/노량진1구역_1_메인_(1).png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMyAg/MDAxNzk3ODM3NzM2OTA0.Kvgzk-zTD3pyf3vsEODoIevMMnE-uIq4TGowv4XWTegg.q4bnfUB6l5YEP9hGibEUX3Wv6VLMv6DfflTFoDCmU0Ug.PNG/%B3%EB%B7%AE%C1%F81%B1%B8%BF%AA_1_%B8%DE%C0%CE_%281%29.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMyAg/MDAxNzk3ODM3NzM2OTA0.Kvgzk-zTD3pyf3vsEODoIevMMnE-uIq4TGowv4XWTegg.q4bnfUB6l5YEP9hGibEUX3Wv6VLMv6DfflTFoDCmU0Ug.PNG/노량진1구역_1_메인_(1).png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -272,10 +380,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224525107968.png",
           "alt": "노량진6구역 59A 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMTc0/MDAxNzk3ODMxNzk1MTkz.w6NXkS40LW5tYdyNJGin_DG1sQHW4WUp34idN2cdUDAg.AyuzjcObfw698LEtj3whTaIFSb-RdCwwFLMvZoZ7UoMg.PNG/cccf3f1f-ff26-4555-bfb7-0ae44f898587_%281%29.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMTc0/MDAxNzk3ODMxNzk1MTkz.w6NXkS40LW5tYdyNJGin_DG1sQHW4WUp34idN2cdUDAg.AyuzjcObfw698LEtj3whTaIFSb-RdCwwFLMvZoZ7UoMg.PNG/cccf3f1f-ff26-4555-bfb7-0ae44f898587_(1).png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMTc0/MDAxNzk3ODMxNzk1MTkz.w6NXkS40LW5tYdyNJGin_DG1sQHW4WUp34idN2cdUDAg.AyuzjcObfw698LEtj3whTaIFSb-RdCwwFLMvZoZ7UoMg.PNG/cccf3f1f-ff26-4555-bfb7-0ae44f898587_%281%29.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMTc0/MDAxNzk3ODMxNzk1MTkz.w6NXkS40LW5tYdyNJGin_DG1sQHW4WUp34idN2cdUDAg.AyuzjcObfw698LEtj3whTaIFSb-RdCwwFLMvZoZ7UoMg.PNG/cccf3f1f-ff26-4555-bfb7-0ae44f898587_(1).png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -326,10 +434,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224522970514.png",
           "alt": "노량진8구역 59A 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTlfMTYz/MDAxNzk3NjY5MTg3MDc5.oQ90o2EQX7PLV7_LtjCVJ5-5I6Y1mJtwnACSrRscLRsg.WrP2Wz-Avxt0tg05yX2TdrpZ-_Wg06Jhi0zfbhOOLdQg.PNG/01_%B3%EB%B7%AE%C1%F88%B1%B8%BF%AA_1%2B1%C0%D4%C1%D6%B1%C7_%BD%E6%B3%D7%C0%CF.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTlfMTYz/MDAxNzk3NjY5MTg3MDc5.oQ90o2EQX7PLV7_LtjCVJ5-5I6Y1mJtwnACSrRscLRsg.WrP2Wz-Avxt0tg05yX2TdrpZ-_Wg06Jhi0zfbhOOLdQg.PNG/01_노량진8구역_1+1입주권_썸네일.png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTlfMTYz/MDAxNzk3NjY5MTg3MDc5.oQ90o2EQX7PLV7_LtjCVJ5-5I6Y1mJtwnACSrRscLRsg.WrP2Wz-Avxt0tg05yX2TdrpZ-_Wg06Jhi0zfbhOOLdQg.PNG/01_%B3%EB%B7%AE%C1%F88%B1%B8%BF%AA_1%2B1%C0%D4%C1%D6%B1%C7_%BD%E6%B3%D7%C0%CF.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTlfMTYz/MDAxNzk3NjY5MTg3MDc5.oQ90o2EQX7PLV7_LtjCVJ5-5I6Y1mJtwnACSrRscLRsg.WrP2Wz-Avxt0tg05yX2TdrpZ-_Wg06Jhi0zfbhOOLdQg.PNG/01_노량진8구역_1+1입주권_썸네일.png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -380,10 +488,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224522878868.png",
           "alt": "노량진4구역 원문 확인 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTlfMjM0/MDAxNzk3NjYzNDI1MDg5.c3fOiEVG1AnF3zrCaVMhHWY5Mh2buQp-bigdxlw0nmUg.eS84m2Dk0usxvqKKhXepFdnLyATLAhrNnv86WoqI9vIg.PNG/024163d3-2342-4f40-a3e3-bbbdbaa9b887_%282%29.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTlfMjM0/MDAxNzk3NjYzNDI1MDg5.c3fOiEVG1AnF3zrCaVMhHWY5Mh2buQp-bigdxlw0nmUg.eS84m2Dk0usxvqKKhXepFdnLyATLAhrNnv86WoqI9vIg.PNG/024163d3-2342-4f40-a3e3-bbbdbaa9b887_(2).png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTlfMjM0/MDAxNzk3NjYzNDI1MDg5.c3fOiEVG1AnF3zrCaVMhHWY5Mh2buQp-bigdxlw0nmUg.eS84m2Dk0usxvqKKhXepFdnLyATLAhrNnv86WoqI9vIg.PNG/024163d3-2342-4f40-a3e3-bbbdbaa9b887_%282%29.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTlfMjM0/MDAxNzk3NjYzNDI1MDg5.c3fOiEVG1AnF3zrCaVMhHWY5Mh2buQp-bigdxlw0nmUg.eS84m2Dk0usxvqKKhXepFdnLyATLAhrNnv86WoqI9vIg.PNG/024163d3-2342-4f40-a3e3-bbbdbaa9b887_(2).png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -579,14 +687,14 @@
       "refund": 0,
       "initial": null,
       "total": null,
-      "status": "available",
+      "status": "on_hold",
       "inventory": "owned",
       "featured": false,
       "public": false,
       "listedAt": "2026-12-18",
       "verified": "2026.12.18",
       "verificationLabel": "2026년 12월 3주차 확인매물",
-      "blogTitle": "■노량진1구역 1+1 매물｜매매가 45억 · 초투 36억 · 99㎡+59㎡",
+      "blogTitle": "■[노출종료]노량진1구역 1+1 매물｜매매가 45억 ·  · 99㎡+59㎡",
       "blogUrl": "https://blog.naver.com/partir_12/224521891932",
       "imageUrl": "assets/properties/BLOG-224521891932.png",
       "imageAlt": "노량진1구역 59 입주권 대표 이미지",
@@ -596,10 +704,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224521891932.png",
           "alt": "노량진1구역 59 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMThfMTM3/MDAxNzk3NTgyOTMyNDg3.L78KpTN8WdJ9o4_alpdwoSrvBiJGmgRCSTA8UAUDhrAg.WCOihgMEY9NvpUDw0f9vFzO9OwA9XBCsijE_hvDsl5Ug.PNG/00_main_thumbnail.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMjkz/MDAxNzk3OTIxMTA1NjY4.QeG9F3FGfnB6ZNM3QQlcqVo6OfASiOM5r2t7q767AEkg.ic5MSepcrGwO_ok2tbmSyjVk-TUx6CldeUuXwkMnEhcg.PNG/00_main_thumbnail.png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMThfMTM3/MDAxNzk3NTgyOTMyNDg3.L78KpTN8WdJ9o4_alpdwoSrvBiJGmgRCSTA8UAUDhrAg.WCOihgMEY9NvpUDw0f9vFzO9OwA9XBCsijE_hvDsl5Ug.PNG/00_main_thumbnail.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMjkz/MDAxNzk3OTIxMTA1NjY4.QeG9F3FGfnB6ZNM3QQlcqVo6OfASiOM5r2t7q767AEkg.ic5MSepcrGwO_ok2tbmSyjVk-TUx6CldeUuXwkMnEhcg.PNG/00_main_thumbnail.png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -650,10 +758,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224521679581.png",
           "alt": "노량진1구역 84 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMThfMTc2/MDAxNzk3NTczNTM3NTAw.L7mq9rj9FwOUBhfutCuv_3MF8FM7fWMiZsBYNJJ2jF0g.oisr0uEf9DiySQR7RPtn1BTaN1lbWD-af23jGuzWOBQg.PNG/c1445b3a-e027-4f4e-9580-56f7ea6e020a_%281%29.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMThfMTc2/MDAxNzk3NTczNTM3NTAw.L7mq9rj9FwOUBhfutCuv_3MF8FM7fWMiZsBYNJJ2jF0g.oisr0uEf9DiySQR7RPtn1BTaN1lbWD-af23jGuzWOBQg.PNG/c1445b3a-e027-4f4e-9580-56f7ea6e020a_(1).png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMThfMTc2/MDAxNzk3NTczNTM3NTAw.L7mq9rj9FwOUBhfutCuv_3MF8FM7fWMiZsBYNJJ2jF0g.oisr0uEf9DiySQR7RPtn1BTaN1lbWD-af23jGuzWOBQg.PNG/c1445b3a-e027-4f4e-9580-56f7ea6e020a_%281%29.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMThfMTc2/MDAxNzk3NTczNTM3NTAw.L7mq9rj9FwOUBhfutCuv_3MF8FM7fWMiZsBYNJJ2jF0g.oisr0uEf9DiySQR7RPtn1BTaN1lbWD-af23jGuzWOBQg.PNG/c1445b3a-e027-4f4e-9580-56f7ea6e020a_(1).png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -704,10 +812,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224521665490.png",
           "alt": "노량진1구역 84 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMThfMTMw/MDAxNzk3NTcyOTI3Mzc2.UEv5PhYanqHxyZuPLz3h1PT04gqWerpdfjIGO_X5uJMg.lA7pDOsjLIi4o_TBOfwY4qmiSFDtAJfFG88YqMMJtf4g.PNG/183e5d16-cd3b-4f08-8b56-985484582f58_%281%29.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMThfMTMw/MDAxNzk3NTcyOTI3Mzc2.UEv5PhYanqHxyZuPLz3h1PT04gqWerpdfjIGO_X5uJMg.lA7pDOsjLIi4o_TBOfwY4qmiSFDtAJfFG88YqMMJtf4g.PNG/183e5d16-cd3b-4f08-8b56-985484582f58_(1).png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMThfMTMw/MDAxNzk3NTcyOTI3Mzc2.UEv5PhYanqHxyZuPLz3h1PT04gqWerpdfjIGO_X5uJMg.lA7pDOsjLIi4o_TBOfwY4qmiSFDtAJfFG88YqMMJtf4g.PNG/183e5d16-cd3b-4f08-8b56-985484582f58_%281%29.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMThfMTMw/MDAxNzk3NTcyOTI3Mzc2.UEv5PhYanqHxyZuPLz3h1PT04gqWerpdfjIGO_X5uJMg.lA7pDOsjLIi4o_TBOfwY4qmiSFDtAJfFG88YqMMJtf4g.PNG/183e5d16-cd3b-4f08-8b56-985484582f58_(1).png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -758,10 +866,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224521645687.png",
           "alt": "노량진1구역 59+59 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMThfMTI2/MDAxNzk3NTcyMDU5MDc1._kPpIIIOcMh5Uk5x_B7s403EFSU51BqI2Ef6DmlrZFsg.3pC6LDGNbHQBJxfk8IR7WAy0ejgOSWd0JFRefrNwDgYg.PNG/%B3%EB%B7%AE%C1%F81%B1%B8%BF%AA_1_1_%B8%C5%B9%B0_%C1%A4%BA%B8.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMThfMTI2/MDAxNzk3NTcyMDU5MDc1._kPpIIIOcMh5Uk5x_B7s403EFSU51BqI2Ef6DmlrZFsg.3pC6LDGNbHQBJxfk8IR7WAy0ejgOSWd0JFRefrNwDgYg.PNG/노량진1구역_1_1_매물_정보.png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMThfMTI2/MDAxNzk3NTcyMDU5MDc1._kPpIIIOcMh5Uk5x_B7s403EFSU51BqI2Ef6DmlrZFsg.3pC6LDGNbHQBJxfk8IR7WAy0ejgOSWd0JFRefrNwDgYg.PNG/%B3%EB%B7%AE%C1%F81%B1%B8%BF%AA_1_1_%B8%C5%B9%B0_%C1%A4%BA%B8.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMThfMTI2/MDAxNzk3NTcyMDU5MDc1._kPpIIIOcMh5Uk5x_B7s403EFSU51BqI2Ef6DmlrZFsg.3pC6LDGNbHQBJxfk8IR7WAy0ejgOSWd0JFRefrNwDgYg.PNG/노량진1구역_1_1_매물_정보.png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -812,10 +920,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224520270996.png",
           "alt": "노량진6구역 84A 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTdfMjE1/MDAxNzk3NDg2MDAyNDU0.DADKVTVBO7QOV39sQNGzbgrLBVDV96Rk9ol2xHKZqNog.shWNZwsLw-XG2bboT12kwYW82eE8VqJ-wqZAaGs0np8g.PNG/38382265-933b-4bd6-bbb5-ab5434a501db_%281%29.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTdfMjE1/MDAxNzk3NDg2MDAyNDU0.DADKVTVBO7QOV39sQNGzbgrLBVDV96Rk9ol2xHKZqNog.shWNZwsLw-XG2bboT12kwYW82eE8VqJ-wqZAaGs0np8g.PNG/38382265-933b-4bd6-bbb5-ab5434a501db_(1).png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTdfMjE1/MDAxNzk3NDg2MDAyNDU0.DADKVTVBO7QOV39sQNGzbgrLBVDV96Rk9ol2xHKZqNog.shWNZwsLw-XG2bboT12kwYW82eE8VqJ-wqZAaGs0np8g.PNG/38382265-933b-4bd6-bbb5-ab5434a501db_%281%29.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTdfMjE1/MDAxNzk3NDg2MDAyNDU0.DADKVTVBO7QOV39sQNGzbgrLBVDV96Rk9ol2xHKZqNog.shWNZwsLw-XG2bboT12kwYW82eE8VqJ-wqZAaGs0np8g.PNG/38382265-933b-4bd6-bbb5-ab5434a501db_(1).png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -866,10 +974,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224520115468.png",
           "alt": "노량진7구역 84B 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTdfODgg/MDAxNzk3NDc5MjIxNDYx.-VxUE6MMtp0PP66OeGMNDOJCrBEuLrQnXqqKjx6GUisg.YcKamNiNj1jGRik87Dpts4Ph7_Gtg0fABe7zDN4nQGsg.PNG/01_%B8%DE%C0%CE%BD%E6%B3%D7%C0%CF_2_%282%29.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTdfODgg/MDAxNzk3NDc5MjIxNDYx.-VxUE6MMtp0PP66OeGMNDOJCrBEuLrQnXqqKjx6GUisg.YcKamNiNj1jGRik87Dpts4Ph7_Gtg0fABe7zDN4nQGsg.PNG/01_메인썸네일_2_(2).png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTdfODgg/MDAxNzk3NDc5MjIxNDYx.-VxUE6MMtp0PP66OeGMNDOJCrBEuLrQnXqqKjx6GUisg.YcKamNiNj1jGRik87Dpts4Ph7_Gtg0fABe7zDN4nQGsg.PNG/01_%B8%DE%C0%CE%BD%E6%B3%D7%C0%CF_2_%282%29.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTdfODgg/MDAxNzk3NDc5MjIxNDYx.-VxUE6MMtp0PP66OeGMNDOJCrBEuLrQnXqqKjx6GUisg.YcKamNiNj1jGRik87Dpts4Ph7_Gtg0fABe7zDN4nQGsg.PNG/01_메인썸네일_2_(2).png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -920,10 +1028,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224518861192.png",
           "alt": "노량진6구역 원문 확인 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTZfMTM2/MDAxNzk3Mzk4NTAyOTg2.jZeSc6ay0zVTv3HEVV_PL9ii3rGUND0SGeChm0e7uh0g.t6A9EDaEWq7qRnEey3lDNAs4YIvz-LzhuyV_uwLKqWwg.PNG/%B3%EB%B7%AE%C1%F86%B1%B8%BF%AA_22.43%BE%EF_%B8%C5%B9%B0_%B9%E8%B3%CA_%281%29.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTZfMTM2/MDAxNzk3Mzk4NTAyOTg2.jZeSc6ay0zVTv3HEVV_PL9ii3rGUND0SGeChm0e7uh0g.t6A9EDaEWq7qRnEey3lDNAs4YIvz-LzhuyV_uwLKqWwg.PNG/노량진6구역_22.43억_매물_배너_(1).png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTZfMTM2/MDAxNzk3Mzk4NTAyOTg2.jZeSc6ay0zVTv3HEVV_PL9ii3rGUND0SGeChm0e7uh0g.t6A9EDaEWq7qRnEey3lDNAs4YIvz-LzhuyV_uwLKqWwg.PNG/%B3%EB%B7%AE%C1%F86%B1%B8%BF%AA_22.43%BE%EF_%B8%C5%B9%B0_%B9%E8%B3%CA_%281%29.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTZfMTM2/MDAxNzk3Mzk4NTAyOTg2.jZeSc6ay0zVTv3HEVV_PL9ii3rGUND0SGeChm0e7uh0g.t6A9EDaEWq7qRnEey3lDNAs4YIvz-LzhuyV_uwLKqWwg.PNG/노량진6구역_22.43억_매물_배너_(1).png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -974,10 +1082,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224516945701.png",
           "alt": "노량진6구역 84A 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTVfMTA4/MDAxNzk3MzA4MjYzNzUx.nKVQVLRqwzwbzBQdyiMAEK8A7w8rrpXslMYIRkBLFlEg.NJ9EX6TuLV1DG-Q7RTtXvqHTD9gofpblbCRW-tQgU7Ig.PNG/38382265-933b-4bd6-bbb5-ab5434a501db_%281%29.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTVfMTA4/MDAxNzk3MzA4MjYzNzUx.nKVQVLRqwzwbzBQdyiMAEK8A7w8rrpXslMYIRkBLFlEg.NJ9EX6TuLV1DG-Q7RTtXvqHTD9gofpblbCRW-tQgU7Ig.PNG/38382265-933b-4bd6-bbb5-ab5434a501db_(1).png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTVfMTA4/MDAxNzk3MzA4MjYzNzUx.nKVQVLRqwzwbzBQdyiMAEK8A7w8rrpXslMYIRkBLFlEg.NJ9EX6TuLV1DG-Q7RTtXvqHTD9gofpblbCRW-tQgU7Ig.PNG/38382265-933b-4bd6-bbb5-ab5434a501db_%281%29.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTVfMTA4/MDAxNzk3MzA4MjYzNzUx.nKVQVLRqwzwbzBQdyiMAEK8A7w8rrpXslMYIRkBLFlEg.NJ9EX6TuLV1DG-Q7RTtXvqHTD9gofpblbCRW-tQgU7Ig.PNG/38382265-933b-4bd6-bbb5-ab5434a501db_(1).png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -1028,10 +1136,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224516860565.png",
           "alt": "노량진1구역 84 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTVfMjIz/MDAxNzk3MzAzNDE1NDQz.doI3zjZs5bW5n7ODJIFfRX_ljv877Mlv4p_wBR_BlIMg.rU060G68x3ND1UMykOrWtDyG3rNEZvc9BMChDBkb5rEg.PNG/01_%B3%EB%B7%AE%C1%F81%B1%B8%BF%AA_%C0%CC%C1%D6%C0%D4%C1%D6%B1%C7_%BD%E6%B3%D7%C0%CF.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTVfMjIz/MDAxNzk3MzAzNDE1NDQz.doI3zjZs5bW5n7ODJIFfRX_ljv877Mlv4p_wBR_BlIMg.rU060G68x3ND1UMykOrWtDyG3rNEZvc9BMChDBkb5rEg.PNG/01_노량진1구역_이주입주권_썸네일.png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTVfMjIz/MDAxNzk3MzAzNDE1NDQz.doI3zjZs5bW5n7ODJIFfRX_ljv877Mlv4p_wBR_BlIMg.rU060G68x3ND1UMykOrWtDyG3rNEZvc9BMChDBkb5rEg.PNG/01_%B3%EB%B7%AE%C1%F81%B1%B8%BF%AA_%C0%CC%C1%D6%C0%D4%C1%D6%B1%C7_%BD%E6%B3%D7%C0%CF.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTVfMjIz/MDAxNzk3MzAzNDE1NDQz.doI3zjZs5bW5n7ODJIFfRX_ljv877Mlv4p_wBR_BlIMg.rU060G68x3ND1UMykOrWtDyG3rNEZvc9BMChDBkb5rEg.PNG/01_노량진1구역_이주입주권_썸네일.png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -1352,10 +1460,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224513415832.png",
           "alt": "노량진2구역 59B 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTJfOTQg/MDAxNzk3MDQ3Mzg1ODk0.eIpK-jXEqAND2BSAcawK7_12qiPhk2JZ7qS5SPanJh8g.O__KuiZGEzLo3swaU5HkykMQ66soJdQZt93HUmPK-1kg.PNG/%B3%EB%B7%AE%C1%F82%B1%B8%BF%AA_%B5%E5%C6%C4%C0%CE_%BE%C6%B8%A3%C6%BC%BE%C6_28%BE%EF.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTJfOTQg/MDAxNzk3MDQ3Mzg1ODk0.eIpK-jXEqAND2BSAcawK7_12qiPhk2JZ7qS5SPanJh8g.O__KuiZGEzLo3swaU5HkykMQ66soJdQZt93HUmPK-1kg.PNG/노량진2구역_드파인_아르티아_28억.png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTJfOTQg/MDAxNzk3MDQ3Mzg1ODk0.eIpK-jXEqAND2BSAcawK7_12qiPhk2JZ7qS5SPanJh8g.O__KuiZGEzLo3swaU5HkykMQ66soJdQZt93HUmPK-1kg.PNG/%B3%EB%B7%AE%C1%F82%B1%B8%BF%AA_%B5%E5%C6%C4%C0%CE_%BE%C6%B8%A3%C6%BC%BE%C6_28%BE%EF.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMTJfOTQg/MDAxNzk3MDQ3Mzg1ODk0.eIpK-jXEqAND2BSAcawK7_12qiPhk2JZ7qS5SPanJh8g.O__KuiZGEzLo3swaU5HkykMQ66soJdQZt93HUmPK-1kg.PNG/노량진2구역_드파인_아르티아_28억.png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -2162,10 +2270,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224506843085.png",
           "alt": "노량진2구역 59B 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDdfNDgg/MDAxNzk2NjA0NjExNTYz.kuEQyPz0KTm3FL9WOLgSgFaxgZEVJspmAJ96Z9WEMkEg.ISjnUG0naRMg8uqahiwdtpyfJoVxwx9RHsQNWqdSMF4g.PNG/%B3%EB%B7%AE%C1%F82%B1%B8%BF%AA_%B5%E5%C6%C4%C0%CE_%BE%C6%B8%A3%C6%BC%BE%C6_28%BE%EF.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDdfNDgg/MDAxNzk2NjA0NjExNTYz.kuEQyPz0KTm3FL9WOLgSgFaxgZEVJspmAJ96Z9WEMkEg.ISjnUG0naRMg8uqahiwdtpyfJoVxwx9RHsQNWqdSMF4g.PNG/노량진2구역_드파인_아르티아_28억.png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDdfNDgg/MDAxNzk2NjA0NjExNTYz.kuEQyPz0KTm3FL9WOLgSgFaxgZEVJspmAJ96Z9WEMkEg.ISjnUG0naRMg8uqahiwdtpyfJoVxwx9RHsQNWqdSMF4g.PNG/%B3%EB%B7%AE%C1%F82%B1%B8%BF%AA_%B5%E5%C6%C4%C0%CE_%BE%C6%B8%A3%C6%BC%BE%C6_28%BE%EF.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDdfNDgg/MDAxNzk2NjA0NjExNTYz.kuEQyPz0KTm3FL9WOLgSgFaxgZEVJspmAJ96Z9WEMkEg.ISjnUG0naRMg8uqahiwdtpyfJoVxwx9RHsQNWqdSMF4g.PNG/노량진2구역_드파인_아르티아_28억.png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
@@ -2648,10 +2756,10 @@
           "role": "cover",
           "url": "assets/properties/BLOG-224501733815.png",
           "alt": "노량진6구역 84A 입주권 대표 이미지",
-          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDJfMTU5/MDAxNzk2MjEyNzU5NjEz.rOpyYLYNbb8NqEwYN3pRUazvgtarJzaEis1pd0_Acq8g.gxKW1_o9n3z7A_VxSH7-ZQqWHS2Ae_FLg4-HdHpEdEIg.PNG/%B3%EB%B7%AE%C1%F86%B1%B8%BF%AA_84A_%C5%F5%C0%DA_%B8%C5%B9%B0.png?type=s3"
+          "sourceUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDJfMTU5/MDAxNzk2MjEyNzU5NjEz.rOpyYLYNbb8NqEwYN3pRUazvgtarJzaEis1pd0_Acq8g.gxKW1_o9n3z7A_VxSH7-ZQqWHS2Ae_FLg4-HdHpEdEIg.PNG/노량진6구역_84A_투자_매물.png?type=s3"
         }
       ],
-      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDJfMTU5/MDAxNzk2MjEyNzU5NjEz.rOpyYLYNbb8NqEwYN3pRUazvgtarJzaEis1pd0_Acq8g.gxKW1_o9n3z7A_VxSH7-ZQqWHS2Ae_FLg4-HdHpEdEIg.PNG/%B3%EB%B7%AE%C1%F86%B1%B8%BF%AA_84A_%C5%F5%C0%DA_%B8%C5%B9%B0.png?type=s3",
+      "sourceImageUrl": "https://blogthumb.pstatic.net/MjAyNjEyMDJfMTU5/MDAxNzk2MjEyNzU5NjEz.rOpyYLYNbb8NqEwYN3pRUazvgtarJzaEis1pd0_Acq8g.gxKW1_o9n3z7A_VxSH7-ZQqWHS2Ae_FLg4-HdHpEdEIg.PNG/노량진6구역_84A_투자_매물.png?type=s3",
       "source": "네이버 블로그",
       "advertising": {
         "reviewStatus": "needs_review",
